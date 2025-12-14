@@ -1,0 +1,58 @@
+{
+    "total_logs": 100,
+    "by_level": {
+        "ERROR": 32,
+        "WARNING": 35,
+        "INFO": 33
+    },
+    "by_user": {
+        "1": {
+            "total": 10,
+            "errors": 3
+        },
+        "2": {
+            "total": 10,
+            "errors": 0
+        },
+        "3": {
+            "total": 10,
+            "errors": 3
+        },
+        "4": {
+            "total": 10,
+            "errors": 5
+        },
+        "5": {
+            "total": 10,
+            "errors": 3
+        },
+        "6": {
+            "total": 10,
+            "errors": 3
+        },
+        "7": {
+            "total": 10,
+            "errors": 4
+        },
+        "8": {
+            "total": 10,
+            "errors": 3
+        },
+        "9": {
+            "total": 10,
+            "errors": 4
+        },
+        "10": {
+            "total": 10,
+            "errors": 4
+        }
+    },
+    "error_messages": [],
+    "top_error_messages": [
+        "enim adipisci aspernatur nemo numquam omnis facere dolorem dolor ex quis temporibus incidunt ab delectus culpa quo reprehenderit blanditiis asperiores accusantium ut quam in voluptatibus voluptas ipsam dicta",
+        "est rerum tempore vitae sequi sint nihil reprehenderit dolor beatae ea dolores neque fugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis qui aperiam non debitis possimus qui neque nisi nulla",
+        "animi esse sit aut sit nesciunt assumenda eum voluptas quia voluptatibus provident quia necessitatibus ea rerum repudiandae quia voluptatem delectus fugit aut id quia ratione optio eos iusto veniam iure",
+        "facere qui nesciunt est voluptatum voluptatem nisi sequi eligendi necessitatibus ea at rerum itaque harum non ratione velit laboriosam quis consequuntur ex officiis minima doloremque voluptas ut aut",
+        "modi ut in nulla repudiandae dolorum nostrum eos aut consequatur omnis ut incidunt est omnis iste et quam voluptates sapiente aliquam asperiores nobis amet corrupti repudiandae provident"
+    ]
+}
