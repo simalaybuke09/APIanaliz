@@ -28,6 +28,6 @@ Proje, kök dizininden bir Python paketi olarak (`python -m src.main`) çalışt
 
 
 <img src="downloads\applog.png"  width="500" height="300">
-<img src="C:\Users\oyunc\Downloads\betiködev2\downloads\raw_posts.png"  width="500" height="300">
-<img src="C:\Users\oyunc\Downloads\betiködev2\downloads\summarycsv.png"  width="500" height="300">
-<img src="C:\Users\oyunc\Downloads\betiködev2\downloads\summaryjson.png"  width="500" height="300">
+<img src="downloads\raw_posts.png"  width="500" height="300">
+<img src="downloads\summarycsv.png"  width="500" height="300">
+<img src="downloads\summaryjson.png"  width="500" height="300">
